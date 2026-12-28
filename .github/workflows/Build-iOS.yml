@@ -1,0 +1,23 @@
+name: Build iOS IPA
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build unsigned app
+        run: |
+          xcodebuild -project SoChiTieuOTo.xcodeproj -scheme SoChiTieuOTo -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+      - name: Package unsigned IPA
+        run: |
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/SoChiTieuOTo.app Payload/
+          /usr/bin/zip -r SoChiTieuOTo-unsigned.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SoChiTieuOTo-unsigned-IPA
+          path: SoChiTieuOTo-unsigned.ipa
+          retention-days: 14
