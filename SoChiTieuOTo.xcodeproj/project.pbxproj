@@ -1,0 +1,30 @@
+// !$*UTF8*$!
+{
+  archiveVersion = 1;
+  classes = {};
+  objectVersion = 56;
+  objects = {
+    A00000000000000000000001 = { isa = PBXProject; buildConfigurationList = A00000000000000000000010; compatibilityVersion = "Xcode 14.0"; mainGroup = A00000000000000000000002; projectDirPath = ""; projectRoot = ""; targets = (A00000000000000000000005, ); };
+    A00000000000000000000002 = { isa = PBXGroup; children = (A00000000000000000000003, A00000000000000000000004, ); sourceTree = "<group>"; };
+    A00000000000000000000003 = { isa = PBXGroup; path = SoChiTieuOTo; sourceTree = "<group>"; children = (A00000000000000000000011, A00000000000000000000012, A00000000000000000000013, A00000000000000000000014, ); };
+    A00000000000000000000004 = { isa = PBXGroup; name = Products; sourceTree = "<group>"; children = (A00000000000000000000006, ); };
+    A00000000000000000000005 = { isa = PBXNativeTarget; buildConfigurationList = A00000000000000000000020; buildPhases = (A00000000000000000000030, ); buildRules = (); dependencies = (); name = SoChiTieuOTo; productName = SoChiTieuOTo; productReference = A00000000000000000000006; productType = "com.apple.product-type.application"; };
+    A00000000000000000000006 = { isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SoChiTieuOTo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+    A00000000000000000000010 = { isa = XCConfigurationList; buildConfigurations = (A00000000000000000000021, A00000000000000000000022, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+    A00000000000000000000020 = { isa = XCConfigurationList; buildConfigurations = (A00000000000000000000023, A00000000000000000000024, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+    A00000000000000000000011 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+    A00000000000000000000012 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Expense.swift; sourceTree = "<group>"; };
+    A00000000000000000000013 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseStore.swift; sourceTree = "<group>"; };
+    A00000000000000000000014 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+    A00000000000000000000031 = { isa = PBXBuildFile; fileRef = A00000000000000000000011; };
+    A00000000000000000000032 = { isa = PBXBuildFile; fileRef = A00000000000000000000012; };
+    A00000000000000000000033 = { isa = PBXBuildFile; fileRef = A00000000000000000000013; };
+    A00000000000000000000034 = { isa = PBXBuildFile; fileRef = A00000000000000000000014; };
+    A00000000000000000000030 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000031, A00000000000000000000032, A00000000000000000000033, A00000000000000000000034, ); runOnlyForDeploymentPostprocessing = 0; };
+    A00000000000000000000021 = { isa = XCBuildConfiguration; buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; PRODUCT_BUNDLE_IDENTIFIER = vn.chatgpt.sochitieuto; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2"; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "So Chi Tieu O To"; }; name = Debug; };
+    A00000000000000000000022 = { isa = XCBuildConfiguration; buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; PRODUCT_BUNDLE_IDENTIFIER = vn.chatgpt.sochitieuto; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2"; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "So Chi Tieu O To"; }; name = Release; };
+    A00000000000000000000023 = { isa = XCBuildConfiguration; buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; PRODUCT_BUNDLE_IDENTIFIER = vn.chatgpt.sochitieuto; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2"; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "So Chi Tieu O To"; }; name = Debug; };
+    A00000000000000000000024 = { isa = XCBuildConfiguration; buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; PRODUCT_BUNDLE_IDENTIFIER = vn.chatgpt.sochitieuto; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2"; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "So Chi Tieu O To"; }; name = Release; };
+  };
+  rootObject = A00000000000000000000001;
+}
